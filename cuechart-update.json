@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "app": "cuechart",
+  "versionName": "1.0.0-beta.4",
+  "notes": [
+    "경기 상세(이닝별 기록·하이런 강조)",
+    "개인 통계 검색·이전 경기 이력",
+    "설정에서 현재 버전 확인"
+  ],
+  "android": {
+    "packageName": "com.daewon.billiards.beta",
+    "versionCode": 4,
+    "apkUrl": "https://drive.usercontent.google.com/download?id=1mmQOyuDb5Arn43L5V9tCF7yEytGN5vhN&export=download&confirm=t",
+    "sha256": "54981fa147171fbb42890f0d89662772753700a3e980f29cb24abc324fc7ba50",
+    "size": 50953516
+  }
+}
