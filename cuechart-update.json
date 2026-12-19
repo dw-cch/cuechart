@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "app": "cuechart",
-  "versionName": "1.0.0-beta.5",
+  "versionName": "1.0.0-beta.6",
   "notes": [
-    "경기 상세 이닝 표 열 정렬 수정",
-    "선수 선택: 검색한 이름이 신규 등록 이름칸에 자동 입력",
-    "핸디 입력칸 안내 문구 제거"
+    "홈 최근 경기에서 상대전적(최근 1개월) 화면 추가",
+    "승/패 배지와 우측 상단 이전 버튼",
+    "긴 선수명 자동 축소"
   ],
   "android": {
     "packageName": "com.daewon.billiards.beta",
-    "versionCode": 5,
+    "versionCode": 6,
     "apkUrl": "https://drive.usercontent.google.com/download?id=1mmQOyuDb5Arn43L5V9tCF7yEytGN5vhN&export=download&confirm=t",
-    "sha256": "2eb7de2a0d86f1e6ddeda2309d801d672e9dc8dd1571c3d31f64fbebba449255",
-    "size": 50953516
+    "sha256": "3781ded9424fd9a7e6dd5e9afdf0fc02a75f73c7ebe021193e6aaf504d2e3e6d",
+    "size": 50965804
   }
 }
