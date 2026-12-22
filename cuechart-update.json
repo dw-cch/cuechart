@@ -1,17 +1,16 @@
 {
   "schema": 1,
   "app": "cuechart",
-  "versionName": "1.0.0-beta.6",
+  "versionName": "1.0.0-beta.7",
   "notes": [
-    "홈 최근 경기에서 상대전적(최근 1개월) 화면 추가",
-    "승/패 배지와 우측 상단 이전 버튼",
-    "긴 선수명 자동 축소"
+    "상대전적 화면에 재경기 버튼 추가",
+    "선택한 경기의 두 선수·종목·당시 핸디로 바로 시작"
   ],
   "android": {
     "packageName": "com.daewon.billiards.beta",
-    "versionCode": 6,
+    "versionCode": 7,
     "apkUrl": "https://drive.usercontent.google.com/download?id=1mmQOyuDb5Arn43L5V9tCF7yEytGN5vhN&export=download&confirm=t",
-    "sha256": "3781ded9424fd9a7e6dd5e9afdf0fc02a75f73c7ebe021193e6aaf504d2e3e6d",
-    "size": 50965804
+    "sha256": "93b3fbdc07c1f5c8b254d57c44832b90e6111fca8c54fbac61e4cc1af809e921",
+    "size": 50973996
   }
 }
