@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "app": "cuechart",
-  "versionName": "1.0.0-beta.7",
+  "versionName": "1.0.0-beta.9",
   "notes": [
-    "상대전적 화면에 재경기 버튼 추가",
-    "선택한 경기의 두 선수·종목·당시 핸디로 바로 시작"
+    "경기가 끝나면 결과 사진을 갤러리에 자동 저장",
+    "환경설정에서 자동 저장 켜기/끄기"
   ],
   "android": {
     "packageName": "com.daewon.billiards.beta",
-    "versionCode": 7,
+    "versionCode": 9,
     "apkUrl": "https://drive.usercontent.google.com/download?id=1mmQOyuDb5Arn43L5V9tCF7yEytGN5vhN&export=download&confirm=t",
-    "sha256": "93b3fbdc07c1f5c8b254d57c44832b90e6111fca8c54fbac61e4cc1af809e921",
-    "size": 50973996
+    "sha256": "ea6eeffe28ed849001c19f2e9f7178ec244fb158eb549cdd03350349bb7f3129",
+    "size": 50978092
   }
 }
