@@ -1,9 +1,9 @@
 {
   "app": "cuechart",
   "channel": "pwa",
-  "versionName": "1.0.0-beta.8",
-  "build": "8",
-  "buildId": "46898d87a1c9",
+  "versionName": "1.0.0-beta.9",
+  "build": "9",
+  "buildId": "18115bcb736f",
   "base": "/cuechart/",
   "files": 41
 }
